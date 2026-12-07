@@ -45,6 +45,10 @@ to port `8001` and department requests to port `8002`. The dashboard lists and
 filters employees, shows department membership, and lets you add employees and
 departments.
 
+## Dashboard Screenshot
+
+![People Desk dashboard showing the employee directory and teams](screenshots/dashboard.png)
+
 Interactive API documentation:
 
 - Employee: http://127.0.0.1:8001/docs
